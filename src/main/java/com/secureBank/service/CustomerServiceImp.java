@@ -195,7 +195,7 @@ public class CustomerServiceImp implements CustomerService {
 
         return new CustomerResponse(
                 updatedCustomer.getCustomerId(),
-                updatedCustomer.getFullName(),
+ updatedCustomer.getFullName(),
                 updatedCustomer.getEmail(),
                 updatedCustomer.getMobileNumber(),
                 updatedCustomer.getDateOfBirth(),
